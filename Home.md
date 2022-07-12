@@ -42,7 +42,8 @@ freecodecamp-tributepage on  master
   - An HTML element attribute that show tooltip text for the mouse over on the element.
       - ```title="Close"``` for ```a``` tag modal close.
 - `figure` and `div`
-  - The ```figure``` tag is a self-contained content for diagrams, illustrations, photos and code listings; hence, showing a figure. While ```div``` tag is a division or section of an HTML document that can be styled with CSS through ```class``` and ```id``` attribute, and it can be manipulated by Javascript.
+  - The ```figure``` tag is a self-contained content for diagrams, illustrations, photos and code listings; hence, showing a figure.
+While ```div``` tag is a division or section of an HTML document that can be styled with CSS through ```class``` and ```id``` attribute, and it can be manipulated by Javascript.
     - 
       ```
       <div>
