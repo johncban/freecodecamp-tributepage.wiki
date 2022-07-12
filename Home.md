@@ -27,7 +27,7 @@ freecodecamp-tributepage on  master
 
 #### The following HTML elements are utilized in this project:
 - `id`
-  - An attribute to provide unique id on each element.
+  * An attribute to provide unique id on each element.
     - ```id="main"``` for ```main``` tag.
     - ```id="title"``` for ```h1``` tag.
     - ```id="img-div"``` for ```figure``` tag. 
@@ -39,12 +39,11 @@ freecodecamp-tributepage on  master
     - ```id="openModal``` for modal ```div``` tag.
     - ```id="tribute-link"``` for anchor or ```a``` tag.
 - `title`
-  - An HTML element attribute that show tooltip text for the mouse over on the element.
+  * An HTML element attribute that show tooltip text for the mouse over on the element.
       - ```title="Close"``` for ```a``` tag modal close.
 - `figure` and `div`
-* *   - The ```figure``` tag is a self-contained content for diagrams, illustrations, photos and code listings; hence, showing a figure. While ```div``` tag is a division or section of an HTML document that can be styled with CSS through ```class``` and ```id``` attribute, and it can be manipulated by Javascript.
-    - 
-      ```
+  * The ```figure``` tag is a self-contained content for diagrams, illustrations, photos and code listings; hence, showing a figure. While ```div``` tag is a division or section of an HTML document that can be styled with CSS through ```class``` and ```id``` attribute, and it can be manipulated by Javascript.
+   *  ```
       <div>
         ...
           <figure id="img-div" class="image">
@@ -53,9 +52,8 @@ freecodecamp-tributepage on  master
           </figure>
         ...
       </div>
-      ```
+      ```   
 - `img`
-  - 
 - `target`
 - CSS Properties: `max-width` and `height`
 
