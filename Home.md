@@ -1,7 +1,6 @@
 # Project Wiki
 
 This is the documentation side for freeCodeCamp Tribute Page Project.
-<hr/>
 <br/>
 
 ## Project Directory
