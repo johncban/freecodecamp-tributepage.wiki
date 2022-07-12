@@ -43,16 +43,16 @@ freecodecamp-tributepage on  master
       - ```title="Close"``` for ```a``` tag modal close.
 - `figure` and `div`
   * The ```figure``` tag is a self-contained content for diagrams, illustrations, photos and code listings; hence, showing a figure. While ```div``` tag is a division or section of an HTML document that can be styled with CSS through ```class``` and ```id``` attribute, and it can be manipulated by Javascript.
-   *  ```
-      <div>
-        ...
-          <figure id="img-div" class="image">
-            <img id="image" class="image"src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Jose_rizal_signature.svg"> 
-            <figcaption id="img-caption">Jose Rizal</figcaption>
-          </figure>
-        ...
-      </div>
-      ```   
+     *  ```
+        <div>
+          ...
+            <figure id="img-div" class="image">
+              <img id="image" class="image"src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Jose_rizal_signature.svg"> 
+              <figcaption id="img-caption">Jose Rizal</figcaption>
+            </figure>
+          ...
+        </div>
+        ```   
 - `img`
 - `target`
 - CSS Properties: `max-width` and `height`
