@@ -2,6 +2,7 @@
 
 This is the documentation side for freeCodeCamp Tribute Page Project.
 <br/>
+<br/>
 
 ## Project Directory
 The tribute page is composed of 6 files and 4 folders.
