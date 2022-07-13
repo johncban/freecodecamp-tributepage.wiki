@@ -52,9 +52,102 @@ freecodecamp-tributepage on  master
             </figure>
           ...
         </div>
-        ```   
+        ```
 - `img`
+  * The ```img``` tag is used for embedding image in HTML that use two attributes, such as ```src``` for image source and ```alt``` for text alternative for the image.
+    * ``` 
+      <div class="image">
+        <img class="image" src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Jose_rizal_01.jpg">
+      </div>
+      ```
+    * ```
+      ...
+      <img id="image" class="image" src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Jose_rizal_signature.svg">
+      ...
+      ```
+    * ```
+      <div>
+        <p class="par">
+        ...
+        </p>
+          <img class="contentImage" src="https://upload.wikimedia.org/wikipedia/commons/7/7b/José_Rizal_baptism.jpg">
+        ...
+      </div>
+      ```
+    * ``` 
+      <div>
+         <p class="par">
+          ...
+         </p>
+           <img class="contentImage" src="https://upload.wikimedia.org/wikipedia/commons/4/41/Rizal-11.jpg">
+           <br>
+           <cite class="citeImage">
+               ...
+           </cite>
+      </div>
+      ```
+    * ```
+      <div>
+          <p class="par">
+             ...
+          </p>
+            <img class="contentImage" src="https://upload.wikimedia.org/wikipedia/commons/2/20/Ophthalmologist_Business_Card_of_Doctor_Jose_Rizal_from_Hong_Kong_End_of_19_Century.jpg">
+            <br>
+            <cite class="citeImage">
+             ...
+            </cite>
+      </div> 
+      ```
+    * ```
+      <div>
+       <p class="par">
+        ...
+       </p>
+       <img class="contentImage" src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Josephine_Bracken_BR.jpg">
+       <br>
+       <cite class="citeImage">
+        ...
+       </cite>
+      </div>
+      ```
+    * ```
+      <div>
+        <p class="par">
+        ...
+        </p>
+           <img class="contentImage" src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Rizal_execution.jpg">
+           <br>
+           <cite class="citeImage">
+             ...
+           </cite>
+      </div>
+      ```
 - `target`
+  *  The `target` attribute identifies there to open the linked document using the following attributes:
+      *  `_blank` - to open a new window.
+      *  `_self` - to open the link in the same window.
+      *  `_parent` - to open the link in the parent frame.
+      *  `_top` - to open the link in the full body of the window.
+      *  `framename` - it open the link document in the named iframe.
+          * ```
+            <li> ...
+                <ol style="list-style:none">
+                  <li>
+                    <a href="http://biography.yourdictionary.com/answers/biography/jose-rizal-life-timeline.html" id="tribute-link" target="_blank" >biography.yourdictionary.com
+                    </a>
+                  </li>
+                </ol>
+            </li>
+            ```
+          * ```
+             <li> ...
+               <ol style="list-style:none">
+                   <li>
+                     <a href="https://en.wikipedia.org/wiki/Jos%C3%A9_Rizal" id="tribute-link" target="_blank">wikipedia.org</a>
+                   </li>
+               </ol>
+             </li>
+            ```
 - CSS Properties: `max-width` and `height`
 
 ## CSS Element Composition
