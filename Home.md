@@ -171,7 +171,6 @@ freecodecamp-tributepage on  master
         max-width: 100%;
         ...
       }
-
       img {
         ...
         height: auto;
@@ -180,7 +179,113 @@ freecodecamp-tributepage on  master
 
       ```
 
-## CSS Element Composition
+## CSS Element Overview Summary
+
+<img src="https://cdn.statically.io/gh/johncban/freecodecamp-tributepage/2f1d88a4/assets/info/Screen%20Shot%202022-07-14%20at%201.44.25%20AM.png">
 
 
 ## Javascript Accordion
+
+Below is the accordion action documentation.
+
+```
+  /* This is a jQuery function that is called when the document is ready. It is setting up the
+  accordion
+  widget. */
+    $(function() {
+      $( "#accordion" ).accordion({
+        event: "click hoverintent"
+      });
+    });
+   
+    /*
+     * hoverIntent | Copyright 2011 Brian Cherne
+     * http://cherne.net/brian/resources/jquery.hoverIntent.html
+     * modified by the jQuery UI team
+     */
+    /* This is a jQuery function that is called when the document is ready. It is setting up the
+      accordion
+      widget. */
+    $.event.special.hoverintent = {
+      /* Setting up the hoverintent event. */
+      setup: function() {
+        $( this ).bind( "mouseover", jQuery.event.special.hoverintent.handler );
+      },
+      /* Unbind the mouseover event. */
+      teardown: function() {
+        $( this ).unbind( "mouseover", jQuery.event.special.hoverintent.handler );
+      },
+      /* This is the handler function for the hoverintent event. It is setting up the event to be
+      triggered when the mouse is hovered over the target for a certain amount of time. */
+      handler: function( event ) {
+        /* Setting up the variables that will be used in the function. */
+        var currentX, currentY, timeout,
+          args = arguments,
+          target = $( event.target ),
+          previousX = event.pageX,
+          previousY = event.pageY;
+   
+       /**
+        * When the mouse moves, track the current X and Y coordinates of the mouse.
+        * @param event - The event object.
+        */
+        function track( event ) {
+          currentX = event.pageX;
+          currentY = event.pageY;
+        };
+   
+        /**
+         * Clear the mousemove and mouseout events, and clear the timeout.
+         */
+        function clear() {
+          target
+            .unbind( "mousemove", track )
+            .unbind( "mouseout", clear );
+          clearTimeout( timeout );
+        }
+   
+        /**
+         * If the mouse has moved less than 7 pixels in either direction since the last time the
+         * function was called, then trigger a hoverintent event
+         */
+        function handler() {
+          var prop,
+            orig = event;
+   
+          /* This is checking to see if the mouse has moved less than 7 pixels in either direction
+          since the last time the function was called. If it has, then it will trigger a hoverintent
+          event. If it hasn't, then it will set the previousX and previousY variables to the
+          currentX and currentY variables, and set a timeout for 100 milliseconds. */
+          if ( ( Math.abs( previousX - currentX ) +
+              Math.abs( previousY - currentY ) ) < 7 ) {
+            clear();
+   
+            event = $.Event( "hoverintent" );
+            for ( prop in orig ) {
+              if ( !( prop in event ) ) {
+                event[ prop ] = orig[ prop ];
+              }
+            }
+            // Prevent accessing the original event since the new event
+            // is fired asynchronously and the old event is no longer
+            // usable (#6028)
+            delete event.originalEvent;
+   
+            target.trigger( event );
+          } else {
+            previousX = currentX;
+            previousY = currentY;
+            timeout = setTimeout( handler, 100 );
+          }
+        }
+   
+       /* This is setting up the timeout for the hoverintent event. It is setting the timeout to 100
+       milliseconds. It is also binding the mousemove and mouseout events to the target. */
+        timeout = setTimeout( handler, 100 );
+        target.bind({
+          mousemove: track,
+          mouseout: clear
+        });
+      }
+    };
+```
