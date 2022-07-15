@@ -149,7 +149,38 @@ freecodecamp-tributepage on  master
              </li>
             ```
 - CSS Properties: `max-width` and `height`
+  * `max-width` is a CSS property that defines the maximum width of an element that also adapts in the web page's (html body) layout. While the `height` set's the element's height.
+    * ```
+      .contentImage {
+        ...
+        max-width:400x;
+        ...
+      }
+      
+      @media (max-width: 100%) {
+        ...
+      }
+      
+      @media (max-width: auto) {
+        #img-caption {
+          ...
+        }
+      }
+
+      img {
+        max-width: 100%;
+        ...
+      }
+
+      img {
+        ...
+        height: auto;
+        ...
+      }
+
+      ```
 
 ## CSS Element Composition
+
 
 ## Javascript Accordion
